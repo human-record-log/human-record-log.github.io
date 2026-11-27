@@ -27,6 +27,25 @@ FP16에서 INT4로 바꾸면 Weight만 놓고 봤을 때 105 GB를 줄이는 셈
 
 실제로는 Scale, Zero Point, 양자화하지 않은 레이어와 실행에 필요한 메모리도 들어갑니다. 그래서 35 GB짜리 Weight라고 해서 VRAM 35 GB에 모델이 무조건 올라가는 건 아니에요.
 
+## 실제 Qwen 체크포인트를 A6000에서 비교하면?
+
+70B 이론값만 보면 실제 모델 파일이 얼마나 큰지 감이 잘 안 와요. 그래서 Qwen3.8-27B를 기준으로 비교했습니다.
+
+| 모델 | Weight 형식 | 공개 파일 용량(약 GB) | A6000 48GB 한 장 |
+| --- | --- | ---: | --- |
+| [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | BF16 | 55.6 | Weight만으로도 초과 |
+| [Qwen3.8-27B-FP8](https://huggingface.co/Qwen/Qwen3.8-27B-FP8) | FP8 | 30.9 | 로딩 여지 있음, 커널 확인 |
+| [derikn/Qwen3.8-27B-AWQ-INT4](https://huggingface.co/derikn/Qwen3.8-27B-AWQ-INT4) | INT4 W4A16 | 19.6 | KV 공간 확보에 유리, 호환성 확인 |
+| [nvidia/Qwen3.8-27B-NVFP4](https://huggingface.co/nvidia/Qwen3.8-27B-NVFP4) | 혼합 NVFP4/FP8 | 21.9 | 네이티브 FP4 미지원, 실행 가능 여부 별도 확인 |
+
+BF16과 FP8은 Qwen 공식 배포본이고 AWQ와 NVFP4는 각각 외부 개발자와 NVIDIA의 양자화 배포본입니다. 파일 용량은 공개 자료의 근삿값으로, [AWQ 모델 카드](https://huggingface.co/derikn/Qwen3.8-27B-AWQ-INT4/blob/main/README.md)와 [Hugging Face 비교 기록](https://huggingface.co/Qwen/Qwen3.8-27B/discussions/192), [INT4 비교 자료](https://huggingface.co/TelperionAI/Qwen3.8-27B-INT4-AWQ-GPTQ)를 참고했습니다. 원본은 약 55.6GB로 보고되어 있습니다. 전체 파일 목록을 직접 합산하는 조회는 완료하지 못했으므로 정확한 다운로드 크기는 각 저장소의 Files 탭에서 확인하세요. 실제 VRAM과 실측 tok/s는 아닙니다. FP16과 BF16은 둘 다 2 bytes를 사용합니다.
+
+BF16 대비 AWQ 공개 파일 크기는 약 65% 작습니다(1 - 19.6 / 55.6). A6000 48GB(Ampere, SM 8.6)는 FP8이나 NVFP4 네이티브 연산을 지원하지 않으므로 Weight 형식과 실제 실행 커널을 따로 확인해야 합니다. 특히 NVIDIA의 혼합 NVFP4/FP8 체크포인트가 A6000에서 그대로 실행된다고 보장할 수는 없어요.
+
+제 서버의 Host RAM은 512GB이고 오프로딩은 최대 100GB까지 사용해 봤습니다. Qwen3.8의 Hybrid Attention 구조와 캐시 용량별 계산은 [LLM 서빙 글](../llm-kv-cache-offloading/)에 정리했습니다. 위 모델들을 모두 직접 실행해 본 비교는 아닙니다.
+
+RTX PRO 4500 Blackwell은 32GB GDDR7과 5세대 Tensor Core를 갖추고 FP8, FP4 네이티브 연산을 지원합니다. A6000의 48GB보다 VRAM은 적지만 지원되는 NVFP4 W4A4 커널을 쓰면 정밀도 변환에 의존하는 경로와 다른 연산 성능을 기대할 수 있어요. 반대로 긴 입력과 동시 요청을 위한 KV 공간은 A6000이 유리할 수 있습니다. 두 GPU의 실제 tok/s를 직접 비교한 결과는 아닙니다. [NVIDIA 공식 사양](https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-4500/)과 [서빙 글](../llm-kv-cache-offloading/)에 정리한 비교를 참고하세요.
+
 ## 양자화하면 컨텍스트도 길어질까?
 
 Weight 양자화로 확보한 VRAM을 KV Cache에 쓸 수 있으니, 메모리 때문에 길이를 제한하고 있었다면 도움이 됩니다. 근데 Weight를 INT4로 바꾼다고 KV Cache까지 자동으로 INT4가 되는 건 아니더라고요.

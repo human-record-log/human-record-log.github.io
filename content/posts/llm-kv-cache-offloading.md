@@ -1,6 +1,6 @@
 ---
 title: "LLM 서빙할 때 GPU만 늘리면 될까? 모델부터 메모리까지"
-description: "2026년 11월 기준 vLLM 서빙 경험을 바탕으로 Dense와 MoE 모델 선택, Prefill과 Decode, KV Cache, GPU와 RAM 증설 및 동시 요청 처리 기준을 정리했습니다."
+description: "2026년 11월 기준 RTX A6000 48GB와 Host RAM 512GB 환경에서 Qwen3.8 양자화 모델, MoE, KV Cache 및 최대 100GB 오프로딩 경험을 정리했습니다."
 date: "2026-11-28"
 category: "AI, SW 아키텍처"
 tags: ["LLM", "KV Cache", "vLLM", "GPU"]
@@ -25,7 +25,56 @@ Dense 모델은 일반적으로 각 토큰을 처리할 때 모든 레이어의 
 | 여러 GPU 사용 | TP, PP 등 | TP, PP, EP 등 |
 | 추가 병목 | GPU 간 통신 | Expert 쏠림과 토큰 전송 |
 
+실제 Qwen3.8 계열에도 [Dense 27B](https://huggingface.co/Qwen/Qwen3.8-27B)와 [MoE 2.4T-A95B](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B)가 있습니다. 후자는 전체 2.4조 파라미터 중 약 950억 개가 활성화되는 모델이라 A6000 한 장과 Host RAM 512GB만으로 전체 Weight를 올리는 것은 현실적이지 않습니다. 4비트 이론값만 약 1.2TB입니다.
+
 MoE라고 KV Cache까지 활성 파라미터 비율만큼 작아지는 건 아닙니다. 캐시는 Attention 구조에 따라 따로 계산해야 해요. Expert Parallelism(EP)으로 Expert를 여러 GPU에 나눌 수도 있지만 GPU 간 통신 속도와 부하 균형이 중요합니다. 이 부분은 제가 직접 EP를 운영해 얻은 실측 결과가 아니라 모델 선택 시 고려할 구조적인 차이입니다.
+
+## A6000 48GB 한 장으로 Qwen을 띄운다면?
+
+제가 사용하는 서버에는 Host RAM이 512GB 있고, 오프로딩은 최대 100GB까지 해봤어요. 512GB 전부를 GPU 메모리처럼 쓰는 건 아닙니다. 아래는 RTX A6000(Ampere, SM 8.6) 한 장을 기준으로 비교한 내용이고, 실제 GPU 장수나 모든 체크포인트를 직접 구동했다는 뜻은 아니에요.
+
+Qwen3.8-27B를 기준으로 정밀도별 공개 체크포인트를 비교해 봤습니다. 실제 로딩에는 CUDA 작업 공간과 KV Cache도 들어갑니다.
+
+| 모델 | Weight 형식 | 공개 파일 용량(약 GB) | A6000 48GB 한 장 |
+| --- | --- | ---: | --- |
+| [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | BF16 | 55.6 | Weight만으로도 초과 |
+| [Qwen3.8-27B-FP8](https://huggingface.co/Qwen/Qwen3.8-27B-FP8) | FP8 | 30.9 | 로딩 여지 있음, 커널 확인 |
+| [derikn/Qwen3.8-27B-AWQ-INT4](https://huggingface.co/derikn/Qwen3.8-27B-AWQ-INT4) | INT4 W4A16 | 19.6 | KV 공간 확보에 유리, 호환성 확인 |
+| [nvidia/Qwen3.8-27B-NVFP4](https://huggingface.co/nvidia/Qwen3.8-27B-NVFP4) | 혼합 NVFP4/FP8 | 21.9 | 네이티브 FP4 미지원, 실행 가능 여부 별도 확인 |
+
+BF16과 FP8은 Qwen 공식 배포본이고 AWQ와 NVFP4는 각각 외부 개발자와 NVIDIA의 양자화 배포본입니다. 파일 용량은 공개 자료의 근삿값으로, [AWQ 모델 카드](https://huggingface.co/derikn/Qwen3.8-27B-AWQ-INT4/blob/main/README.md)와 [Hugging Face 비교 기록](https://huggingface.co/Qwen/Qwen3.8-27B/discussions/192), [INT4 비교 자료](https://huggingface.co/TelperionAI/Qwen3.8-27B-INT4-AWQ-GPTQ)를 참고했습니다. 원본은 약 55.6GB로 보고되어 있습니다. 전체 파일 목록을 직접 합산하는 조회는 완료하지 못했으므로 정확한 다운로드 크기는 각 저장소의 Files 탭에서 확인하세요. 실제 VRAM과 실측 tok/s는 아닙니다. FP16과 BF16은 둘 다 2 bytes를 사용합니다.
+
+A6000은 Ampere 기반으로 FP16/BF16, INT8/INT4 Tensor Core 연산을 지원하지만 FP8이나 NVFP4 네이티브 Tensor Core 연산은 지원하지 않아요. FP8 또는 NVFP4 체크포인트도 엔진과 버전에 따라 Weight를 복원해서 계산하는 커널로 실행할 수 있지만, 최신 GPU와 동일한 저정밀 연산 속도를 기대하면 안 됩니다.
+
+| GPU 세대 | 저정밀 연산에서 확인할 점 |
+| --- | --- |
+| Ampere (RTX A6000) | AWQ/GPTQ W4A16 등 지원 커널, FP8/FP4 네이티브 연산 없음 |
+| Ada (RTX 6000 Ada) | FP8 Tensor Core 지원, NVFP4 네이티브 연산 없음 |
+| Hopper (H100) | FP8 Tensor Core 지원, NVFP4 네이티브 연산 없음 |
+| Blackwell | FP8 및 NVFP4 네이티브 연산 지원, 엔진과 커널 확인 필요 |
+
+같은 4비트라도 저장 형식과 실제 연산 정밀도가 다릅니다. A6000이라면 AWQ/GPTQ와 Marlin 같은 지원 커널부터 확인하는 게 좋겠어요. [NVIDIA RTX A6000 사양](https://www.nvidia.com/en-us/products/workstations/rtx-a6000/)과 [vLLM 양자화 호환표](https://docs.vllm.ai/en/stable/features/quantization/)를 참고했습니다.
+
+## A6000 48GB와 RTX PRO 4500 Blackwell 32GB는 뭐가 다를까?
+
+새 GPU라고 무조건 더 긴 Context를 쓸 수 있는 건 아니에요. RTX PRO 4500 Blackwell은 FP4를 하드웨어에서 처리할 수 있지만 VRAM은 A6000보다 16GB 적습니다.
+
+| 항목 | RTX A6000 | RTX PRO 4500 Blackwell |
+| --- | --- | --- |
+| 아키텍처 | Ampere (SM 8.6) | Blackwell (SM 12.0) |
+| VRAM | 48GB GDDR6 | 32GB GDDR7 |
+| Tensor Core | 3세대 | 5세대 |
+| FP8 / FP4 네이티브 | 미지원 | 지원 |
+| PCIe | Gen4 x16 | Gen5 x16 |
+| 이론 단방향 PCIe 대역폭 | 약 31.5 GB/s | 약 63 GB/s |
+
+같은 NVFP4 체크포인트라도 A6000에서는 지원되는 Weight-only 커널이 낮은 정밀도로 저장한 값을 복원해 연산하는 방식이 필요할 수 있습니다. Blackwell에서는 지원되는 W4A4 커널로 FP4 연산을 직접 가속할 수 있어요. 모델별 커널과 vLLM 버전에 따라 실제 실행 경로는 달라집니다.
+
+예를 들어 약 21.9GB NVFP4 체크포인트를 단순히 빼 보면 48GB에서는 26.1GB, 32GB에서는 10.1GB가 남습니다. 이건 파일 용량과 명목 VRAM을 단순 비교한 예시일 뿐 실제 KV 할당량은 아니에요. CUDA 작업 공간, Scale, 비양자화 레이어 및 단위 차이도 고려해야 합니다.
+
+PCIe Gen5 x16이 실제로 협상되는 시스템이라면 8 GiB 전송의 이론 하한도 약 0.27초에서 0.14초로 줄어듭니다. 다만 이것이 곧 tok/s가 두 배가 된다는 뜻은 아닙니다. 제가 사용한 Host RAM 512GB와 최대 100GB 오프로딩은 실제 경험이고, 두 GPU 간 성능 비교는 사양에 따른 분석이지 실측 결과가 아닙니다.
+
+참고: [RTX PRO 4500 Blackwell 공식 사양](https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-4500/), [RTX A6000 공식 사양](https://www.nvidia.com/en-us/products/workstations/rtx-a6000/).
 
 ## Prefill과 Decode를 따로 봐야 하는 이유
 
@@ -67,6 +116,28 @@ GPU가 계산하는 동안 CPU와 GPU가 PCIe로 데이터를 주고받아야 �
 | KV Cache 양자화 | 토큰당 캐시 메모리 감소 |
 | Prefix Caching | 동일한 앞부분의 계산과 캐시 재사용 |
 
+## Host RAM 512GB 중 최대 100GB까지 오프로딩
+
+제가 실제로 사용해 본 오프로딩 용량은 최대 100GB입니다. RAM이 512GB 있다고 해서 전부 할당하지는 않았어요. 아래는 설정 용량을 늘릴 때 얼마나 더 많은 KV를 보관할 수 있는지 계산해 본 표입니다.
+
+Qwen3.8-27B는 64개 레이어 중 16개가 Full Attention, 48개가 Gated DeltaNet인 Hybrid 모델입니다. [공식 config.json](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json)의 KV Head 4개, Head Dimension 256을 적용하면 Full Attention KV만 BF16에서 토큰당 64 KiB(2 × 16 × 4 × 256 × 2 bytes), FP8에서 32 KiB입니다. Gated DeltaNet의 recurrent state와 convolution state는 별도로 관리되며 일반 KV와 같은 방식으로 길이에 비례하지 않습니다. 계산 편의를 위해 아래는 GiB 단위로 비교합니다. 실제 최대 100GB의 설정 단위와 런타임 사용량은 별도로 측정하지 않았습니다.
+
+| CPU KV 버퍼 | BF16 KV 토큰 슬롯 | FP8 KV 토큰 슬롯 | 32K(32,768토큰) 캐시 상당량 BF16 / FP8 |
+| ---: | ---: | ---: | ---: |
+| 0 GiB | 0 | 0 | 0 / 0 |
+| 16 GiB | 262,144 | 524,288 | 8 / 16 |
+| 32 GiB | 524,288 | 1,048,576 | 16 / 32 |
+| 64 GiB | 1,048,576 | 2,097,152 | 32 / 64 |
+| 100 GiB | 1,638,400 | 3,276,800 | 50 / 100 |
+
+이건 Full Attention KV만 대상으로 계산한 CPU 버퍼의 이론적인 총량입니다. Gated DeltaNet state, MTP, 하이브리드 캐시 블록 배치와 오프로딩 백엔드 지원 여부는 별도로 고려해야 합니다. 동시에 처리할 수 있는 요청 수나 단일 요청의 최대 컨텍스트가 아니에요. 블록 단위 할당과 Scale, 메타데이터 등의 오버헤드도 제외했습니다. 실제로 16, 32, 64 GiB 각각을 테스트해 속도를 측정했다는 의미도 아닙니다.
+
+A6000의 GPU 메모리 대역폭은 768 GB/s이고 PCIe 4.0 x16의 이론적인 단방향 대역폭은 약 31.5 GB/s입니다. 예를 들어 8 GiB 캐시를 CPU에서 GPU로 한 번 전송한다면 이상적인 조건에서도 약 0.27초가 걸립니다. 실제 전송은 시스템 구성과 NUMA, pinned memory, 전송 중첩 등에 따라 달라져요.
+
+오프로딩 용량을 늘린다고 항상 tok/s가 떨어지는 건 아닙니다. CPU 캐시 Hit로 Prefill 재계산을 피하면 오히려 TTFT가 개선될 수 있고, 활성 데이터가 빈번하게 왕복하면 느려질 수 있어요. 용량 자체보다 재사용률과 실제 전송량이 중요합니다.
+
+vLLM에서 `--kv-offloading-size`는 KV CPU 버퍼의 GiB 단위 크기이고 TP 전체에 대한 합계입니다. 반면 `--cpu-offload-gb`는 GPU별 Weight 오프로딩 용량입니다. 둘을 같은 설정으로 보면 안 돼요. Weight를 CPU에 두는 경우 Forward마다 전송이 발생할 수 있어서 Decode 성능에 더 직접적인 영향을 줍니다. [vLLM 설정 문서](https://docs.vllm.ai/en/latest/configuration/engine_args/) 기준이며 버전에 따라 지원 여부는 달라집니다.
+
 ## 그래서 컨텍스트를 더 길게 쓰려면?
 
 우선 모델이 지원하는 길이와 서빙 엔진의 최대 길이 설정을 확인해야 해요. 메모리가 남는다고 모델의 학습 컨텍스트나 위치 인코딩 한계까지 자동으로 늘어나는 건 아닙니다.
@@ -96,7 +167,7 @@ GPU 두 장의 VRAM을 단순히 더한 숫자가 한 장의 VRAM과 같은 건 
 
 테스트할 때는 입력 길이, 출력 길이, 동시 요청 수를 맞춰야 합니다. Agent가 연쇄 호출을 하는 경우에는 모델 호출 하나의 속도뿐 아니라 전체 업무가 끝날 때까지의 시간도 중요하고요.
 
-제가 지금 쓰는 Weight 양자화와 KV Cache 양자화, Offloading 조합은 제한된 VRAM을 활용하기 위한 선택입니다. RAM 증설도 고려하고 있지만 CPU에 캐시를 더 보관하는 것과 GPU에서 한 요청을 더 길게 처리하는 건 같은 문제가 아니에요. 현재 구성의 tok/s 개선율이나 최대 동시 요청 수는 이 글에서 실측값으로 제시하지 않았습니다.
+제가 지금 쓰는 Weight 양자화와 KV Cache 양자화, Offloading 조합은 제한된 VRAM을 활용하기 위한 선택입니다. Host RAM 512GB 중 최대 100GB까지 오프로딩을 사용해 봤지만 CPU에 캐시를 더 보관하는 것과 GPU에서 한 요청을 더 길게 처리하는 건 같은 문제가 아니에요. 현재 구성의 tok/s 개선율이나 최대 동시 요청 수는 이 글에서 실측값으로 제시하지 않았습니다.
 
 GPU를 추가하기 전에 모델 Weight 때문에 부족한 건지, 긴 요청의 KV Cache 때문인지, 아니면 이미 요청이 몰려 연산이 밀리는 건지부터 구분하는 편이 좋겠습니다.
 
