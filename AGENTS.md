@@ -10,14 +10,14 @@
 - **한 줄 정의**: AI가 만든 뻔한 글이 넘치는 시대에, 실제 사람이 직접 겪고 확인한 1차 경험과 바로 써먹을 수 있는 정보를 남기는 블로그.
 
 그래서 이 블로그에서 가장 중요한 원칙은 하나입니다. **AI가 대신 지어낸 글은 여기에 올리지 않는다.**
-소재는 작성자(주재훈, SW 아키텍트)가 실제로 겪은 일이어야 하고, 수치와 조건은 그가 확인한 것이어야 합니다.
+소재는 작성자(Human Record, SW 아키텍트)가 실제로 겪은 일이어야 하고, 수치와 조건은 직접 확인한 것이어야 합니다.
 AI는 문장을 다듬고 구조를 잡는 데 쓰는 것이지, 경험을 발명하는 데 쓰는 도구가 아닙니다.
 읽는 사람이 "이건 AI가 쓴 티가 난다"고 느끼는 순간 이 블로그의 존재 이유가 사라집니다.
 
 - **사이트**: https://human-record-log.github.io/
 - **저장소**: `human-record-log/human-record-log.github.io` (Next.js App Router, TypeScript, `output: 'export'` 정적 빌드, `gh-pages` 브랜치 배포)
 - **주제 축**: AI와 소프트웨어 아키텍처, 숫자로 따져보는 생활 경제(여행, 약값, 구독료처럼 실제로 돈이 나가는 것)
-- **작성자**: 주재훈 (Software Architect, https://github.com/human-record-log)
+- **작성자**: Human Record (Software Architect, https://github.com/human-record-log)
 
 ## 2. 문체 규칙
 

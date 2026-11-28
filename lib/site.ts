@@ -8,7 +8,7 @@ export const SITE = {
   locale: "ko_KR",
   lang: "ko",
   author: {
-    name: "주재훈",
+    name: "Human Record",
     url: "https://github.com/human-record-log",
   },
   /** 한 곳에서 관리하는 사이트 성격 안내 문구 (홈·글·푸터·llms.txt 공통) */
