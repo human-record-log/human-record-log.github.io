@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 const POST_SECTIONS = [
   { id: "ai", title: "AI" },
   { id: "life", title: "생활" },
+  { id: "math", title: "수학" },
   { id: "other", title: "기타" },
 ];
 
