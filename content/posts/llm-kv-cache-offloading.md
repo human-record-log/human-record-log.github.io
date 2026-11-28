@@ -1,5 +1,5 @@
 ---
-title: "LLM 서빙할 때 GPU만 늘리면 될까? 모델부터 메모리까지"
+title: "LLM 서버에 RAM 512GB를 달고 알게 된 것들"
 description: "2026년 11월 기준 RTX A6000 48GB와 Host RAM 512GB 환경에서 Qwen3.8 양자화 모델, MoE, KV Cache 및 최대 100GB 오프로딩 경험을 정리했습니다."
 date: "2026-11-28"
 category: "AI, SW 아키텍처"
