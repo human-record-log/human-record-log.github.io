@@ -14,6 +14,7 @@
 
 ## 글
 
+- [KV 캐시를 RAM에 옮겨도 한 요청은 더 길어지지 않았다](https://human-record-log.github.io/posts/llm-kv-cache-offloading/): 2026년 11월 기준 Host RAM 512GB 서버에서 vLLM의 KV 캐시 오프로딩 버퍼를 늘린 경험과, 요청 하나의 최대 길이를 확인하는 방법.
 - [같은 4비트 모델을 쓰는데 성능이 다른 이유](https://human-record-log.github.io/posts/llm-weight-quantization/): 2026년 11월 기준 RTX PRO 4500 Blackwell 32GB 한 장에서 Qwen3.8 체크포인트를 비교하고, FP8과 NVFP4 네이티브 연산 지원 여부를 중심으로 같은 4비트에서 성능이 갈리는 이유와 Calibration Set 선택 기준을 정리.
 - [LLM API 붙이는 거랑, 실제 제품에 굴리는 건 완전 다른 문제더라](https://human-record-log.github.io/posts/llm-api-vs-product/): 데모에서는 금방 붙는 LLM API가 실제 제품에서는 왜 더 어려워지는지, 비결정성과 지연 시간, 비용 구조를 중심으로 정리한 글.
 - [서울에서 일본 마운자로 당일치기, 어디가 제일 쌀까? (대마도 vs 후쿠오카 vs 오사카 비교)](https://human-record-log.github.io/posts/seoul-japan-mounjaro-daytrip/): 대마도, 후쿠오카, 오사카를 항공권과 현지 교통, 약값까지 합산해 비교한 2026년 12월 기준 서울 출발 당일치기 최저가 정리.
