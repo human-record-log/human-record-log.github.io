@@ -203,14 +203,6 @@ img {
   text-wrap: balance;
 }
 
-.hero .hero-eyebrow {
-  margin: 0 0 12px;
-  color: var(--fg-faint);
-  font-size: 0.82rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-}
-
 .hero p {
   margin: 14px 0 0;
   max-width: 36em;

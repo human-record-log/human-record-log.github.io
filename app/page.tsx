@@ -40,7 +40,6 @@ export default function HomePage() {
       <JsonLd data={jsonLd} />
       <div className="container">
         <section className="hero">
-          <p className="hero-eyebrow">AI와 시스템, 그리고 숫자로 따져 본 선택들</p>
           <h1>{SITE.name}</h1>
           <p>ai가 글을 너무 많이써서 귀한 인간 자료 남기기용</p>
         </section>
