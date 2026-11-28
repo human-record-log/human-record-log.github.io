@@ -12,9 +12,14 @@ export const metadata: Metadata = {
 const POST_SECTIONS = [
   { id: "ai", title: "AI" },
   { id: "life", title: "생활" },
+  { id: "science", title: "과학" },
   { id: "math", title: "수학" },
   { id: "other", title: "기타" },
 ];
+
+const LISTED_TITLES = POST_SECTIONS.filter(({ id }) => id !== "other").map(
+  ({ title }) => title,
+);
 
 export default function HomePage() {
   const posts = getAllPosts();
@@ -22,7 +27,7 @@ export default function HomePage() {
     ...section,
     posts: posts.filter((post) => {
       if (section.id === "other") {
-        return post.category !== "AI" && post.category !== "생활";
+        return !LISTED_TITLES.includes(post.category);
       }
       return post.category === section.title;
     }),
