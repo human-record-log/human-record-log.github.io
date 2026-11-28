@@ -2,7 +2,7 @@
 title: "같은 4비트 모델을 쓰는데 성능이 다른 이유"
 description: "2026년 11월 기준 RTX PRO 4500 Blackwell 32GB에서 쓴 LLM 양자화 경험입니다. FP8과 NVFP4 네이티브 연산을 중심으로 같은 4비트 모델의 속도와 메모리가 갈리는 이유, Calibration 기준을 정리했습니다."
 date: "2026-11-28"
-category: "AI, SW 아키텍처"
+category: "AI"
 tags: ["LLM", "양자화", "GPU", "vLLM"]
 ---
 

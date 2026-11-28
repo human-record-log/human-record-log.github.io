@@ -2,7 +2,7 @@
 title: "KV 캐시를 CPU에 옮겨도 최대 요청 길이는 그대로였다"
 description: "2026년 11월, RTX PRO 4500 Blackwell 32GB와 Host RAM 512GB로 vLLM을 운영하며 KV 캐시 오프로딩 버퍼를 100 GiB로 설정했습니다. 최대 요청 길이가 그대로였던 경험과 캐시 용량 계산을 정리했습니다."
 date: "2026-11-28"
-category: "AI, llm serving, KV Cache"
+category: "AI"
 tags: ["LLM", "KV Cache", "vLLM", "GPU"]
 ---
 

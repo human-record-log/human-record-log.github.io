@@ -256,6 +256,41 @@ img {
 
 /* --- post list ------------------------------------------------------------- */
 
+.category-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.category-nav a {
+  padding: 7px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--fg-muted);
+  font-size: 0.9rem;
+}
+
+.category-nav a:hover,
+.category-nav a:focus-visible {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.category-section {
+  scroll-margin-top: 72px;
+}
+
+.category-section + .category-section {
+  margin-top: 40px;
+}
+
+.category-section__title {
+  margin: 0 0 12px;
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+
 .post-list {
   display: flex;
   flex-direction: column;
