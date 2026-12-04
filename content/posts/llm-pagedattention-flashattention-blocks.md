@@ -1,7 +1,8 @@
 ---
-title: "Attention 커널이 20% 느려져도 전체 처리량이 늘어난 이유"
-description: "2026년 11월 기준, PagedAttention과 FlashAttention이 각각 줄이는 비용을 구분하고, 커널 지연 20~26%를 감수하고 처리량을 얻는 교환비를 정리했습니다."
+title: "PagedAttention과 FlashAttention이 줄이는 메모리 비용은 다르다"
+description: "PagedAttention은 KV 캐시 할당 낭비를 줄이고, FlashAttention은 GPU 메모리 입출력을 줄입니다. PagedAttention 논문의 커널 지연과 전체 처리량이 다르게 움직인 이유를 정리합니다."
 date: "2026-11-28"
+updated: "2026-12-04"
 category: "AI"
 tags: ["LLM", "PagedAttention", "FlashAttention", "GPU"]
 ---
@@ -66,3 +67,8 @@ KV Quantization은 값을 줄이는 쪽입니다. BF16 KV 16GB를 기준으로 F
 VRAM 예산은 Weight, KV, peak 임시 메모리, runtime 예약의 합으로 잡습니다. NVFP4 체크포인트가 21.9GB이니 gpu_memory_utilization 0.9로 28.8GB를 잡아도 CUDA 그래프와 임시 버퍼를 떼면 KV와 실행 공간에 4GB에서 6GB가 남습니다. 더하고 뺀 계산값이고, 정확한 값은 vLLM 시작 로그의 GPU KV cache 줄이 알려 줍니다. 이 자리에서 KV를 FP8로 저장하면 같은 공간에 두 배 길이를 담습니다.
 
 아직 재지 못한 것이 있습니다. 논문의 20~26%가 제 카드와 지금 vLLM 버전에서도 나오는지, block 크기를 16에서 32로 바꿨을 때 처리량이 어떻게 달라지는지는 확인하지 않았습니다. Nsight Systems로 kernel 시간을 보고, 같은 프롬프트와 같은 동시 요청 수에서 block 크기만 바꿔 재 보면 이 표를 제 환경 숫자로 바꿀 수 있습니다. 그 전까지 위 숫자는 A100 논문 조건과 제 계산값입니다.
+
+## 같이 읽기
+
+- [Q, K, V와 KV 캐시의 관계](/posts/llm-prefill-decode-qkv-attention/)
+- [RTX PRO 4500에서 KV 캐시를 CPU로 옮긴 실험](/posts/llm-kv-cache-offloading/)

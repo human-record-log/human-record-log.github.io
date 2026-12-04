@@ -1,7 +1,8 @@
 ---
-title: "토큰 하나를 만들 때 다시 계산하는 것과 저장해 두는 것"
-description: "2026년 11월 기준, Prefill과 Decode에서 새로 계산하는 것과 KV Cache에서 다시 쓰는 것을 나눠 정리했습니다. 새 토큰이 붙어도 앞쪽 Attention Weight가 바뀌지 않는 이유까지 다룹니다."
+title: "LLM의 Prefill과 Decode에서 다시 계산하는 것과 저장해 두는 것"
+description: "LLM의 Prefill과 Decode에서 Q, K, V를 계산하고 KV 캐시를 재사용하는 과정을 정리합니다. 새 토큰이 추가돼도 앞쪽 Attention Weight가 바뀌지 않는 이유를 예로 설명합니다."
 date: "2026-11-28"
+updated: "2026-12-04"
 category: "AI"
 tags: ["LLM", "Attention", "KV Cache", "vLLM"]
 ---
@@ -88,3 +89,8 @@ TTFT 500ms, TPOT 25ms/token, 출력 101개를 예로 들면 마지막 토큰까�
 제 서버는 RTX PRO 4500 Blackwell 32GB에 Host RAM 512GB를 붙인 구성입니다. 이 구조를 정리하고 나서는 max_model_len과 추론 관련 예산을 따로 보게 됐습니다. 추론 토큰이 길어지면 첫 토큰 시간보다 끝까지 걸리는 시간과 KV 자리가 먼저 문제가 됩니다. 첫 토큰이 느린 것과 답이 늦게 보이는 것은 원인이 다르니까요.
 
 아직 재지 못한 것이 있습니다. 제 환경에서 TTFT 중 큐 대기와 Prefill이 각각 얼마인지, 추론 예산을 줄였을 때 TTFT가 줄어드는지 끝부분만 짧아지는지는 로그만으로 구분이 안 됩니다. vLLM metrics에서 큐 시간과 Prefill 시간을 나눠 보고, 같은 프롬프트에 예산만 바꿔 가며 재 보려고 합니다. 그 숫자가 나오면 위의 계산을 실측으로 바꿔 적어 둘 생각입니다.
+
+## 같이 읽기
+
+- [PagedAttention과 FlashAttention의 서로 다른 메모리 비용](/posts/llm-pagedattention-flashattention-blocks/)
+- [CPU KV 캐시 버퍼와 최대 요청 길이](/posts/llm-kv-cache-offloading/)

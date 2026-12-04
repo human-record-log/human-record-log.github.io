@@ -44,7 +44,7 @@ export async function generateMetadata({
       title: post.title,
       description: post.description,
       publishedTime: `${post.date}T09:00:00+09:00`,
-      modifiedTime: `${post.date}T09:00:00+09:00`,
+      modifiedTime: `${post.updated}T09:00:00+09:00`,
       authors: [SITE.author.name],
       tags: post.tags,
       images: [
@@ -84,7 +84,7 @@ export default async function PostPage({ params }: PageProps) {
     description: post.description,
     inLanguage: "ko-KR",
     datePublished: `${post.date}T09:00:00+09:00`,
-    dateModified: `${post.date}T09:00:00+09:00`,
+    dateModified: `${post.updated}T09:00:00+09:00`,
     articleSection: post.category,
     keywords: post.tags.join(", "),
     image: [`${SITE.url}/og.png`],
@@ -130,6 +130,9 @@ export default async function PostPage({ params }: PageProps) {
                 <FiCalendar aria-hidden="true" />
                 <time dateTime={post.date}>{formatDate(post.date)}</time>
               </span>
+              {post.updated !== post.date ? (
+                <span>수정 <time dateTime={post.updated}>{formatDate(post.updated)}</time></span>
+              ) : null}
               <span>
                 <FiClock aria-hidden="true" />
                 {post.readingTime}분

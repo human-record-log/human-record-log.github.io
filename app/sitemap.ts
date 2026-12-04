@@ -6,7 +6,7 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
-  const newest = posts[0]?.date ?? "2026-11-27";
+  const newest = posts.map(({ updated }) => updated).sort().at(-1) ?? "2026-11-27";
   const newestDate = new Date(`${newest}T09:00:00+09:00`);
 
   return [
@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...posts.map((post) => ({
       url: `${SITE.url}/posts/${post.slug}/`,
-      lastModified: new Date(`${post.date}T09:00:00+09:00`),
+      lastModified: new Date(`${post.updated}T09:00:00+09:00`),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

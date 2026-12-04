@@ -1,7 +1,8 @@
 ---
-title: "위고비, 마운자로 그 다음은?"
-description: "위고비는 GLP-1 하나, 마운자로는 GIP까지 둘, 레타트루타이드는 글루카곤까지 셋을 켭니다. 2026년 11월 기준 3상은 끝났지만 허가 신청이 2027년 1분기로 밀려 아직 살 수 없습니다. TRIUMPH-1의 80주 -28.3%와 이상반응, 허가 일정을 정리했습니다."
+title: "레타트루타이드 3상에서 위고비·마운자로와 달랐던 점"
+description: "2026년 11월까지 공개된 레타트루타이드 3상 결과와 이상반응을 정리합니다. GLP-1, GIP, 글루카곤 수용체 작용이 위고비와 마운자로에서 어떻게 다른지도 비교합니다."
 date: "2026-11-29"
+updated: "2026-12-04"
 category: "과학"
 tags: ["비만약", "레타트루타이드", "GLP-1", "임상 3상"]
 ---
@@ -44,7 +45,9 @@ tags: ["비만약", "레타트루타이드", "GLP-1", "임상 3상"]
 
 이 숫자가 글루카곤 수용체 활성 덕분에 살이 빠졌다는 뜻은 아닙니다. 체중 감소에서 식사량 감소가 얼마, 에너지 소비 증가가 얼마를 차지했는지는 사람 데이터로 분리되지 않았습니다. 회사도 논문도 그 비중을 주장하지 않습니다.
 
-## 2026년 11월까지 나온 3상 숫자
+## 2026년 11월까지 공개된 레타트루타이드 3상 결과
+
+TRIUMPH-1과 TRANSCEND-T2D-1의 수치는 [릴리의 임상 발표](https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-drove-substantial-improvements), TRANSCEND-T2D-2와 TRIUMPH-2는 [별도 임상 발표](https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-delivered-greater-a1c-reduction-and-more)에서 시험 대상과 평가 시점을 함께 확인할 수 있습니다. 서로 다른 시험의 수치만으로 약제 간 우열을 비교할 수는 없습니다.
 
 3상 전에 나온 2상(NEJM 2023)에서는 338명을 48주 관찰했습니다. 12mg군이 평균 24.2% 줄었고 위약은 2.1%였으며, 12mg군 전원이 5% 이상, 93%가 10% 이상, 83%가 15% 이상 감량했습니다. 48주 시점에도 감소가 멈추지 않았고, 이 결과가 3상 설계의 근거가 됐습니다.
 

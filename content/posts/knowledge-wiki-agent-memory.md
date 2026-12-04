@@ -1,7 +1,8 @@
 ---
-title: "Knowledge Wiki, 에이전트가 원문을 다시 읽는 비용을 줄이는 방법"
-description: "2026년 12월 기준 Anthropic Knowledge Wiki의 구축과 조회 구조, 질문당 약 1/15 비용과 240회 손익분기 조건을 RAG 및 CLAUDE.md와 비교했습니다."
+title: "Anthropic Knowledge Wiki는 원문 검색 비용을 어떻게 줄였나"
+description: "Anthropic Knowledge Wiki의 구축 비용과 질문당 비용을 비교합니다. 비용 약 1/15과 240회 손익분기점은 공개 실험의 가정이며, RAG 및 CLAUDE.md와 쓰임이 다릅니다."
 date: "2026-12-02"
+updated: "2026-12-04"
 category: "AI"
 tags: ["Knowledge Wiki", "LLM Agent", "RAG", "Claude Code"]
 ---
@@ -143,3 +144,7 @@ Knowledge Wiki와 CLAUDE.md의 역할을 나누면 이런 식입니다.
 - [Y Combinator, Inside Claude Code With Its Creator Boris Cherny](https://www.youtube.com/watch?v=PQU9o_5rHC4)
 - [Knowledge Wiki 수치 해설](https://xiaohu.ai/en/article/claude-managed-agents-knowledge-wiki/)
 - [글을 접한 Threads 공유 링크](https://www.threads.com/share/BAZsGFJBlg) (원문 접근 불가, 위 공식 자료를 기준으로 확인)
+
+## 같이 읽기
+
+- [LLM 에이전트를 제품으로 운영할 때 생기는 설계 문제](/posts/llm-api-vs-product/)

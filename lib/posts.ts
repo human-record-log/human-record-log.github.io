@@ -12,6 +12,7 @@ export type PostMeta = {
   title: string;
   description: string;
   date: string;
+  updated: string;
   category: string;
   tags: string[];
   readingTime: number;
@@ -44,6 +45,7 @@ function readPost(fileName: string): Post {
     title: String(data.title ?? slug),
     description: String(data.description ?? ""),
     date: String(data.date ?? ""),
+    updated: String(data.updated ?? data.date ?? ""),
     category: String(data.category ?? ""),
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
     readingTime: estimateReadingTime(plain),

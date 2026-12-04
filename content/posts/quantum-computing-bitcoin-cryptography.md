@@ -1,14 +1,15 @@
 ---
-title: "양자컴퓨터가 발전하면 먼저 바뀌는 것들"
-description: "2026년 12월 비트코인 급락의 시장 배경과 양자컴퓨터의 장기 위험을 구분합니다. 큐비트가 계산하는 방식과 오류 정정, 상용화가 암호와 화학 연구에 가져올 변화를 정리했습니다."
+title: "비트코인 급락 이후, 양자컴퓨터가 바꿀 것들"
+description: "2026년 12월 비트코인 급락의 시장 배경과 양자컴퓨터의 거래 서명 위험을 구분합니다. 큐비트, 간섭, 오류 정정과 암호 및 소재 연구의 변화를 설명합니다."
 date: "2026-12-04"
+updated: "2026-12-04"
 category: "과학"
 tags: ["양자컴퓨터", "비트코인", "양자내성암호", "큐비트"]
 ---
 
 2026년 12월 3일 밤, 비트코인이 5만 달러 초반까지 내려갔습니다. 연합뉴스가 인용한 코인베이스 시세는 미국 동부시간 오전 8시 무렵(한국시간 오후 10시 무렵) 50,730달러, 24시간 전보다 14% 넘게 낮은 가격이었습니다. 같은 시기에 미국 정부와 주요 기술 기업이 양자내성암호로 전환하라고 권고했습니다. 두 뉴스가 같이 나왔지만, 가격 하락은 비트코인의 서명이 실제로 깨졌다는 증거가 아닙니다. [연합뉴스 시세 보도](https://www.yna.co.kr/view/AKR20261204003700091)
 
-## 비트코인이 떨어진 날, 어떤 뉴스가 나왔나
+## 비트코인 급락의 배경: 보안 경고와 레버리지 청산
 
 12월 2일 미국 국가안보국(NSA)은 미국 국가안보 시스템 운영자에게 양자내성암호 전환을 서두르라고 권고했습니다. 같은 날 백악관 국가사이버국장실과 NSA, CISA는 최신 AI 연구가 일부 암호 기술에 영향을 줄 수 있다고 밝혔지만, 당장 광범위한 위협이 생긴 것은 아니라고 선을 그었습니다. 기술 기업들도 전환 권고를 지지했습니다. 공개 발표에는 비트코인 키가 탈취됐다거나 실사용 암호를 깨는 양자컴퓨터가 나왔다는 내용이 없습니다. 그보다 앞서 앤트로픽이 공개한 양자내성암호 연구도 영국 국가사이버보안센터(NCSC)는 현재 배포된 표준에 대한 실전 공격으로 보지 않았습니다. 미국 정부가 언급한 발견이 그 공개 연구와 같다고 확인된 것도 아닙니다. [영국 NCSC의 공개 연구 평가](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research) [NSA 권고](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/), [미 정부 공동 발표](https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/), [기술 기업 공동 성명](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 
@@ -16,7 +17,7 @@ tags: ["양자컴퓨터", "비트코인", "양자내성암호", "큐비트"]
 
 안될과학의 12월 영상 [NSA는 왜 “암호를 바꾸라”고 했을까?](https://www.youtube.com/watch?v=Tw7eQmrOQlE)와 [비트코인 흔드는 AI 암호 해독설](https://www.youtube.com/shorts/2SZK1iruk6g)의 공개 소개를 참고했습니다. 시장 수치와 정부 발표의 범위는 위 자료에서 따로 확인했습니다.
 
-## 양자컴퓨터가 충분히 강해지면 무엇이 달라질까
+## 양자컴퓨터가 충분히 강해지면 달라지는 비트코인 서명
 
 비트코인에서 먼저 걱정하는 건 **채굴보다 거래 서명**입니다. 비트코인을 보낼 때 지갑은 개인키로 서명하고, 다른 사람은 공개키로 그 서명이 맞는지 확인합니다. 비트코인이 쓰는 ECDSA와 슈노르 서명은 공개키에서 개인키를 알아내기 어렵다는 수학적 성질에 의존합니다. 충분히 큰 오류 정정 양자컴퓨터에서 쇼어 알고리즘을 실행할 수 있다면 그 전제가 흔들립니다. 채굴에 쓰는 SHA-256 해시는 다른 문제라 같은 설명을 적용할 수 없습니다. [비트코인 슈노르 서명 명세](https://bips.dev/340/), [구글의 암호화폐 양자 위험 분석](https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/)
 
@@ -43,3 +44,7 @@ tags: ["양자컴퓨터", "비트코인", "양자내성암호", "큐비트"]
 회로를 잘 설계해도 제어 신호가 어긋나거나 주변 환경과 상호작용하면 오류가 납니다. 연산이 길어질수록 이를 무시하기 어렵습니다. 그래서 여러 **물리 큐비트**에 하나의 **논리 큐비트**를 나눠 담고, 계산값 자체를 읽지 않으면서 오류의 흔적을 반복해서 측정합니다. 구글 Willow 논문에서 오류 정정에 쓴 101개 물리 큐비트는 논리 메모리 하나를 위한 구성이었습니다. 오류를 줄이며 상태를 보존했다는 실험이지, 그 칩이 실제 비트코인 키 크기에서 쇼어 알고리즘을 돌렸다는 뜻은 아닙니다. [NIST의 하드웨어 설명](https://www.nist.gov/quantum-information-science/quantum-computing-explained), [중성원자 오류 정정 연구](https://www.nature.com/articles/s41586-025-09848-5), [구글 Willow 논문](https://www.nature.com/articles/s41586-024-08449-y), [안될과학의 양자컴퓨터 구현 편](https://www.youtube.com/watch?v=_c1pPDkiQeg)
 
 클라우드에서 장비를 빌려 짧은 회로를 실행하는 것과, 오류를 정정하며 긴 계산을 끝내는 것은 다른 단계입니다. 다음에 큐비트가 몇 개라는 발표를 보면, 물리 큐비트인지 논리 큐비트인지부터 확인할 만합니다. 그다음은 **그 장비가 어느 정도 오류율로 얼마나 긴 계산을 끝냈는지**입니다. 비트코인 서명에 대한 위험도, 새로운 소재를 계산하는 데 드는 비용도 그 숫자를 알아야 판단할 수 있습니다.
+
+## 같이 읽기
+
+- [빠른 검산과 빠른 풀이가 다른 문제인 이유: P vs NP](/posts/p-versus-np-explained/)

@@ -1,7 +1,8 @@
 ---
-title: "같은 4비트 모델을 쓰는데 성능이 다른 이유"
-description: "2026년 11월 기준 RTX PRO 4500 Blackwell 32GB에서 쓴 LLM 양자화 경험입니다. FP8과 NVFP4 네이티브 연산을 중심으로 같은 4비트 모델의 속도와 메모리가 갈리는 이유, Calibration 기준을 정리했습니다."
+title: "LLM 양자화에서 같은 4비트인데 성능이 다른 이유"
+description: "RTX PRO 4500 Blackwell 32GB의 vLLM 운영 경험을 바탕으로 AWQ와 NVFP4의 저장 형식, FP8과 FP4의 하드웨어 지원, PTQ 보정 데이터의 영향을 정리합니다."
 date: "2026-11-28"
+updated: "2026-12-04"
 category: "AI"
 tags: ["LLM", "양자화", "GPU", "vLLM"]
 ---
@@ -164,3 +165,8 @@ Blackwell에서 NVFP4를 쓰는 이유는 저장 크기보다 연산에 있습�
 설정할 때는 [vLLM 양자화 문서](https://docs.vllm.ai/en/latest/features/quantization/)에서 GPU별 지원 여부부터 확인하는 편이 좋겠습니다.
 
 참고: [NVIDIA PTQ 가이드](https://developer.nvidia.com/blog/optimizing-llms-for-performance-and-accuracy-with-post-training-quantization/), [Model Optimizer PTQ Recipes](https://github.com/NVIDIA/Model-Optimizer/blob/main/modelopt_recipes/ptq.md)
+
+## 같이 읽기
+
+- [가중치 양자화와 별개로 KV 캐시를 CPU에 오프로딩한 기록](/posts/llm-kv-cache-offloading/)
+- [모델 가중치와 토큰별 KV 캐시의 차이](/posts/llm-prefill-decode-qkv-attention/)
