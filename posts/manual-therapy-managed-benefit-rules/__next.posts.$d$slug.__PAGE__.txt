@@ -1,0 +1,170 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/2t1-r-_tfywnv.js"
+4:"/_next/static/chunks/20-v9fcr2wb2e.js"
+5:I[22016,["$2","$3","$4"],""]
+6:I[62474,["$2","$3"],"default"]
+7:I[39756,["$2","$3"],"default"]
+8:I[37457,["$2","$3"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2","$3"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2","$3"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/_next/static/chunks/3v1jkjo2q0vfd.css","style"]
+a:X
+d:X
+d:C
+11:T548,{"@context":"https://schema.org","@type":"Article","@id":"https://human-record-log.github.io/posts/manual-therapy-managed-benefit-rules/","headline":"2026년 도수치료 관리급여 가격과 횟수, 실손보험 계산","description":"2026년 7월 시행 기준 도수치료 1회 수가 43,850원과 본인부담률 95%, 기본 연 15회를 정리합니다. 실손보험 금액은 세대별 가정에 따른 계산 예시입니다.","inLanguage":"ko-KR","datePublished":"2026-11-29T09:00:00+09:00","dateModified":"2026-12-04T09:00:00+09:00","articleSection":"생활","keywords":"도수치료, 관리급여, 실손보험, 의료비","image":["https://human-record-log.github.io/og.png"],"author":{"@type":"Person","name":"Human Record","url":"https://github.com/human-record-log"},"publisher":{"@type":"Organization","name":"이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그","url":"https://human-record-log.github.io/"},"isPartOf":{"@type":"WebSite","@id":"https://human-record-log.github.io/#website","name":"이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그","url":"https://human-record-log.github.io/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://human-record-log.github.io/posts/manual-therapy-managed-benefit-rules/"},"url":"https://human-record-log.github.io/posts/manual-therapy-managed-benefit-rules/"}10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$11"}}],["$","div",null,{"className":"container","children":["$","article",null,{"children":[["$","header",null,{"className":"post-header","children":[["$","$L5",null,{"href":"/","className":"back-link","children":[["$","svg",null,{"stroke":"currentColor","fill":"none","strokeWidth":"2","viewBox":"0 0 24 24","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$undefined",[["$","line","0",{"x1":"19","y1":"12","x2":"5","y2":"12","children":[]}],["$","polyline","1",{"points":"12 19 5 12 12 5","children":[]}]]],"style":{},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"글 목록"]}],["$","span",null,{"className":"post-category","children":"생활"}],["$","h1",null,{"children":"2026년 도수치료 관리급여 가격과 횟수, 실손보험 계산"}],"$L12"]}],"$L13","$L14","$L15","$L16"]}]}]],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$a"}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"manual-therapy-managed-benefit-rules","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
+b:[["children",{"s":"posts","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3v1jkjo2q0vfd.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t1-r-_tfywnv.js","async":true}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"theme\");if(t===\"dark\"||t===\"light\"){document.documentElement.dataset.theme=t;}}catch(e){}})();"}}],["$","script",null,{"async":true,"crossOrigin":"anonymous","src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4278170914101108"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"container site-header__inner","children":[["$","$L5",null,{"href":"/","className":"site-title","children":"이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그"}],["$","$L6",null,{}]]}]}],["$","main",null,{"className":"site-main","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","div",null,{"className":"container","children":["$","div",null,{"className":"not-found","children":[["$","h1",null,{"children":"페이지를 찾을 수 없습니다"}],["$","p",null,{"children":"주소가 바뀌었거나 삭제된 글일 수 있어요."}],["$","$L5",null,{"href":"/","children":"글 목록으로 돌아가기"}]]}]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"container site-footer__inner","children":[["$","div",null,{"className":"site-footer__about","children":["$","p",null,{"children":["© ",2026," ","Human Record"]}]}],["$","nav",null,{"className":"site-footer__links","aria-label":"바깥 링크","children":[["$","a",null,{"href":"/llms.txt","children":"llms.txt"}],["$","a",null,{"href":"https://github.com/human-record-log","target":"_blank","rel":"noreferrer noopener","children":"GitHub"}]]}]]}]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0e1013","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"2026년 도수치료 관리급여 가격과 횟수, 실손보험 계산 — 이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그"}],["$","meta","1",{"name":"description","content":"2026년 7월 시행 기준 도수치료 1회 수가 43,850원과 본인부담률 95%, 기본 연 15회를 정리합니다. 실손보험 금액은 세대별 가정에 따른 계산 예시입니다."}],["$","meta","2",{"name":"application-name","content":"이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그"}],["$","link","3",{"rel":"author","href":"https://github.com/human-record-log"}],["$","meta","4",{"name":"author","content":"Human Record"}],["$","meta","5",{"name":"keywords","content":"생활,도수치료,관리급여,실손보험,의료비"}],["$","meta","6",{"name":"creator","content":"Human Record"}],["$","meta","7",{"name":"publisher","content":"Human Record"}],["$","meta","8",{"name":"robots","content":"index, follow"}],["$","meta","9",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","10",{"name":"google-adsense-account","content":"ca-pub-4278170914101108"}],["$","link","11",{"rel":"canonical","href":"https://human-record-log.github.io/posts/manual-therapy-managed-benefit-rules/"}],["$","meta","12",{"property":"og:title","content":"2026년 도수치료 관리급여 가격과 횟수, 실손보험 계산"}],["$","meta","13",{"property":"og:description","content":"2026년 7월 시행 기준 도수치료 1회 수가 43,850원과 본인부담률 95%, 기본 연 15회를 정리합니다. 실손보험 금액은 세대별 가정에 따른 계산 예시입니다."}],["$","meta","14",{"property":"og:url","content":"https://human-record-log.github.io/posts/manual-therapy-managed-benefit-rules/"}],["$","meta","15",{"property":"og:site_name","content":"이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그"}],["$","meta","16",{"property":"og:locale","content":"ko_KR"}],["$","meta","17",{"property":"og:image","content":"https://human-record-log.github.io/og.png"}],["$","meta","18",{"property":"og:image:width","content":"1200"}],["$","meta","19",{"property":"og:image:height","content":"630"}],["$","meta","20",{"property":"og:image:alt","content":"2026년 도수치료 관리급여 가격과 횟수, 실손보험 계산"}],["$","meta","21",{"property":"og:type","content":"article"}],["$","meta","22",{"property":"article:published_time","content":"2026-11-29T09:00:00+09:00"}],"$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$a"}},"a":"$@2c","u":"$@2d","b":"tWUpJ8ZIj5SVi9AOKBfyT"}
+2e:I[6368,["$2","$3","$4"],"default"]
+30:I[97367,["$2","$3"],"OutletBoundary"]
+32:I[27201,["$2","$3"],"IconMark"]
+12:["$","div",null,{"className":"post-meta","children":[["$","span",null,{"children":[["$","svg",null,{"stroke":"currentColor","fill":"none","strokeWidth":"2","viewBox":"0 0 24 24","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$undefined",[["$","rect","0",{"x":"3","y":"4","width":"18","height":"18","rx":"2","ry":"2","children":[]}],["$","line","1",{"x1":"16","y1":"2","x2":"16","y2":"6","children":[]}],["$","line","2",{"x1":"8","y1":"2","x2":"8","y2":"6","children":[]}],["$","line","3",{"x1":"3","y1":"10","x2":"21","y2":"10","children":[]}]]],"style":{},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],["$","time",null,{"dateTime":"2026-11-29","children":"2026년 11월 29일"}]]}],["$","span",null,{"children":["수정 ",["$","time",null,{"dateTime":"2026-12-04","children":"2026년 12월 4일"}]]}],["$","span",null,{"children":[["$","svg",null,{"stroke":"currentColor","fill":"none","strokeWidth":"2","viewBox":"0 0 24 24","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$undefined",[["$","circle","0",{"cx":"12","cy":"12","r":"10","children":[]}],["$","polyline","1",{"points":"12 6 12 12 16 14","children":[]}]]],"style":{},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],12,"분"]}]]}]
+13:["$","$L2e",null,{"slot":"","position":"top"}]
+2f:T3e8f,<p>병원마다 다르게 부르던 도수치료가 7월 1일부터 1회 4만 3,850원으로 통일됐습니다. 한 번에 평균 11만 원을 내던 치료라 값은 내려갔지만, 환자가 95%인 4만 1,657원을 내고 15회를 채우면 62만 4,855원이 나갑니다. 11월 27일 건강보험정책심의위원회가 2027년 1월 적용을 목표로 횟수 기준 개정안을 의결했으니, 연말에 남은 횟수를 세어 볼 때가 됐습니다.</p>
+<p>이번 주에 보건복지부 보도자료와 건강보험심사평가원의 급여기준 질의응답, 금융위원회의 5세대 실손 자료, 보험사 지급기준 변경 안내를 나란히 놓고 15회치를 계산해 봤습니다. 값은 내려갔는데 실손에서 돌려받는 돈도 같이 줄어서, 같은 15회를 받아도 4세대는 47만 원, 5세대는 3만 원 남짓을 돌려받는 15배 차이가 났습니다. 숫자는 2026년 11월 29일 기준이고, 2027년 1월 적용분은 고시가 아직 개정 전이라 확정된 조문으로는 확인하지 못했습니다.</p>
+<h2>도수치료 관리급여 수가와 횟수</h2>
+<p>1회 수가와 본인부담률은 <a href="https://www.mohw.go.kr/gallery.es?act=view&amp;bid=0003&amp;list_no=380113&amp;mid=a10607030000&amp;tag=">보건복지부 안내</a>, 세부 산정 조건은 <a href="https://www.hira.or.kr/bbsDummy.do?brdBltNo=12133&amp;brdScnBltNo=4&amp;pgmid=HIRAA020002000100">건강보험심사평가원 고시와 질의응답</a>에서 확인할 수 있습니다.</p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>2026년 6월까지 (비급여)</th>
+<th>2026년 7월 1일부터 (관리급여)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1회 가격</td>
+<td>병원마다 다름 (평균 약 11만 원)</td>
+<td>43,850원으로 동일</td>
+</tr>
+<tr>
+<td>종별 가산, 야간, 공휴일 가산</td>
+<td>병원마다 다름</td>
+<td>없음</td>
+</tr>
+<tr>
+<td>환자가 내는 돈</td>
+<td>병원이 부르는 값 전액</td>
+<td>진료비의 95%, 1회 4만 1,657원</td>
+</tr>
+<tr>
+<td>건강보험이 내는 돈</td>
+<td>없음</td>
+<td>1회 2,193원</td>
+</tr>
+<tr>
+<td>횟수</td>
+<td>제한 없음</td>
+<td>주 2회, 연 15회 (예외 24회)</td>
+</tr>
+<tr>
+<td>먼저 받아야 하는 치료</td>
+<td>없음</td>
+<td>기본물리치료나 단순재활치료 2주 이상, 4회 이상 뒤 호전이 없을 때</td>
+</tr>
+<tr>
+<td>기록</td>
+<td>없음</td>
+<td>처방한 자, 시행자, 기법, 부위, 소요시간, 효과 평가를 기록해 보관</td>
+</tr>
+</tbody></table>
+<p>관리급여는 과잉 진료 우려가 큰 비급여를 건강보험 안으로 들여와 가격과 기준을 정하는 제도입니다. 근거는 국민건강보험법 시행령 제18조의4 제1항 제4호로, 2026년 2월에 신설됐고 도수치료가 첫 적용 대상입니다. 본인부담률은 선별급여 가운데 가장 높은 95%라, 값이 내려간 것과 별개로 한 번에 나가는 돈은 여전히 4만 원대입니다.</p>
+<h2>횟수를 세는 방식</h2>
+<p>2026년은 7월 1일부터 12월 31일까지만 15회입니다. 연간 기준은 회계연도, 그러니까 1월 1일부터 12월 31일까지이고 올해만 6개월치를 한 해로 봅니다. 주 2회의 주는 월요일부터 일요일까지입니다.</p>
+<p>하루에 경추와 요추를 같이 치료해도 1회로 계산합니다. 부위를 불문하고 1일 1회이고, 다른 병원에 가서 받아도 그날 두 번째는 인정되지 않습니다. 병원은 도수치료관리시스템에서 다른 병원에 다닌 이력까지 합쳐 조회하니, 여기저기 옮겨 다니며 횟수를 늘리는 방식은 통하지 않습니다.</p>
+<p>급여 대상은 요통, 척추관 협착증, 관절 구축처럼 기능 이상과 통증이 이어지는 근골격계 질환입니다. 이 상병명이 주상병이든 부상병이든 적용되고, 근골격계가 아닌 질환에는 아예 산정할 수 없습니다. 의료급여 1종, 2종과 차상위계층도 95%에서 깎아 주지 않습니다.</p>
+<p>실제로 급여가 갈리는 지점은 의사의 판단입니다. 고시는 기본물리치료료나 단순재활치료료에 해당하는 치료를 2주, 그러니까 14일 이상에 걸쳐 4회 이상 먼저 하고, 그 치료에도 호전이 없어 도수치료를 시행하는 경우에만 인정합니다. 나아지지 않았다는 판단과 그 근거는 진료기록에 남아야 합니다. 다른 병원에서 받은 기본물리치료도 인정되고, 7월 1일 전에 받은 것도 인정됩니다. 반대로 수술이나 골절로 관절이 굳은 소견이 뚜렷하면 의사의 판단으로 연 24회까지 늘어나고, 소아 사경이나 수술 뒤 관절운동범위가 줄어든 경우처럼 일찍 치료해야 하면 선행 기간을 채우지 않고 바로 시작할 수 있습니다.</p>
+<p>치료는 30분 이상 의사나 물리치료사가 한 사람을 상대로 손으로 직접 해야 합니다. 처방은 정형외과, 신경외과, 재활의학과, 마취통증의학과 전문의나 보건복지부장관이 정한 교육을 이수한 의사가 내고, 실시는 그 의사나 해당 기관에 상근하는 물리치료사 가운데 교육을 이수한 사람이 합니다. 병원은 처방한 자, 시행자, 시행기법, 시행부위, 소요시간, 치료효과평가를 적은 기록을 작성해 보존해야 합니다. 이 기록은 급여 심사의 근거이면서, 뒤에 실손을 청구할 때 보험사에 낼 자료가 됩니다.</p>
+<h2>15회를 다 채우면 내는 돈</h2>
+<p>43,850원에 15를 곱하면 65만 7,750원입니다. 이 가운데 환자가 62만 4,855원, 건강보험이 3만 2,895원을 냅니다. 여기에 진찰료와 기본물리치료비가 따로 붙는데, 그건 관리급여 밖의 항목이라 병원과 진료 내용에 따라 달라집니다.</p>
+<p>실손에 청구하면 돌려받는 금액은 세대마다 크게 갈립니다. 아래 표는 도수치료 1회분만 있고 진찰료는 없다고 가정하고, 외래로 15회를 받은 경우를 계산한 예시입니다. 개별 계약의 지급액이 아니고, 실제 공제는 보험사 약관과 의료기관 종별을 확인해야 합니다.</p>
+<table>
+<thead>
+<tr>
+<th>실손 세대</th>
+<th>1회 환급</th>
+<th>15회 환급</th>
+<th>15회 실제 부담</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1세대, 2세대</td>
+<td>약관마다 다름</td>
+<td>약관마다 다름</td>
+<td>증권 확인</td>
+</tr>
+<tr>
+<td>3세대</td>
+<td>약 2만 1,657–3만 1,657원</td>
+<td>약 32만–47만 원</td>
+<td>약 15만–30만 원</td>
+</tr>
+<tr>
+<td>4세대</td>
+<td>3만 1,657원</td>
+<td>47만 4,855원</td>
+<td>15만 원</td>
+</tr>
+<tr>
+<td>5세대</td>
+<td>약 2,083원</td>
+<td>약 3만 1,245원</td>
+<td>약 59만 3,610원</td>
+</tr>
+</tbody></table>
+<p>3세대는 급여 자기부담률 10%나 20%와 통원 최소공제 1만~2만 원 중 큰 금액을 뺍니다. 최소공제가 1만 원인 의원이면 1회 3만 1,657원, 2만 원인 병원이면 2만 1,657원이 남습니다.</p>
+<p>4세대는 급여 본인부담금의 20%인 8,331원과 통원 최소공제 1만 원 중 큰 금액을 뺍니다. 그래서 1회에 1만 원을 내고 3만 1,657원을 돌려받습니다. 종합병원이나 상급종합병원은 최소공제가 2만 원이라 환급이 2만 1,657원으로 줄어듭니다.</p>
+<p><a href="https://www.fsc.go.kr/no010101/86831">금융위원회의 5세대 실손 안내</a>에 따르면 5세대는 급여 통원 자기부담을 건강보험 본인부담률, 20%, 최소공제 1만~2만 원 중 가장 큰 값으로 정합니다. 도수치료 본인부담률이 95%라 41,657원의 95%인 3만 9,574원이 공제되고, 남는 건 2,083원입니다. 15회를 다 받아도 3만 원이 조금 넘습니다.</p>
+<p>다만 5세대 가입자는 원래 비급여 도수치료를 한 푼도 보상받지 못했습니다. 5세대 실손은 근골격계 물리치료를 비중증 비급여 특약에서 빼 버렸기 때문입니다. 11만 원을 전액 내던 치료가 4만 4천 원으로 내려간 것만으로도 15회 기준 100만 원 넘게 줄어든 셈이니, 환급액만 보고 손해라고 판단할 일은 아닙니다.</p>
+<p>3세대와 4세대는 6월까지 비급여 특약으로 계산했습니다. 3세대는 도수치료, 체외충격파, 증식치료를 묶어 연 350만 원, 50회 한도에 자기부담 2만 원과 30% 중 큰 금액을 냈습니다. 4세대는 자기부담 30%와 통원 3만 원 중 큰 금액을 냈고, 연 50회 한도에 10회마다 증상 호전을 확인해야 다음 10회가 열렸습니다. 두 세대 모두 7월부터는 급여 항목으로 분류가 바뀌어 위 표의 계산이 적용됩니다.</p>
+<p>1세대와 2세대는 상품별 약관이 제각각이라 표에 숫자로 담지 못했습니다. 1세대나 2세대라면 선택형 할인 특약에서 근골격계 물리치료 면책 옵션을 골랐는지부터 확인해야 합니다. 이 옵션에 가입했다면 도수치료가 급여로 바뀌어도 실손에서는 보장하지 않고, 건강보험만 적용돼 95%를 그대로 냅니다.</p>
+<p>입원 중에 받은 도수치료는 계산이 달라집니다. 3세대부터 5세대까지 급여 입원 자기부담이 20%로 같아서, 본인부담금 41,657원 가운데 20%인 8,331원만 내고 나머지를 돌려받습니다.</p>
+<h2>병원 문 앞에서 갈리는 경우</h2>
+<p>제도가 자리를 잡는 동안 병원 쪽 변화가 먼저 왔습니다. 연합뉴스가 11월 초에 전한 대한물리치료사협회 조사에서 도수치료를 하던 물리치료사 1,235명 가운데 38.4%가 근무지의 도수치료실 인원이 줄거나 치료실이 문을 닫았다고 답했습니다. 7월 초 채널A 취재에서는 도수치료를 없앤 통증의학과가 비슷한 손기술을 쓰는 신장분사치료를 1시간에 21만 원으로 안내하는 장면이 나왔습니다.</p>
+<p>보험금 통계에도 같은 흐름이 찍혔습니다. 국회 보건복지위원회 김윤 의원실이 5개 손해보험사에서 받은 자료를 보면 8월 도수치료 청구액은 19억 원대로 1년 전보다 96% 줄었고, 같은 달 신장분사 냉각치료 청구액은 144억 원대로 218% 늘었습니다. 도수치료 값이 묶이자 다른 비급여로 옮겨 간 겁니다.</p>
+<p>그래서 예약 전에 두 가지를 확인하는 편이 좋습니다. 이 병원이 관리급여 도수치료를 계속하는지, 그리고 받기로 한 치료가 도수치료가 맞는지입니다. 이름만 비슷한 비급여 프로그램은 100% 본인부담에 실손도 세대별 비급여 기준으로만 계산됩니다. 진료비 계산서에 급여로 찍히는지가 가장 확실한 표시입니다.</p>
+<h2>인정 횟수를 넘겼을 때는 먼저 적용 기준을 확인</h2>
+<p>건강보험의 연간 인정 횟수를 넘은 치료는 관리급여로 청구할 수 없습니다. 급여 산정이 안 된다는 설명을 모든 경우에 치료 자체가 금지된다는 뜻으로 읽으면 안 됩니다. 초과분의 비용 분류와 실손 보상 가능 여부는 적용되는 고시, 병원의 청구 분류와 본인 약관을 각각 확인해야 합니다.</p>
+<p>실손보험사들은 이 기준을 그대로 심사에 넣었습니다. DB손해보험은 6월 26일 공지에서 금융감독원 금융행정지도(행2026-41003)에 따라 심사기준을 바꿔, 7월 1일부터 관리급여 수가와 급여기준에 해당하는 경우에만 실손 보험금을 지급한다고 밝혔습니다. AIA생명도 8월 7일부터 같은 기준을 적용한다고 안내했습니다. 기준을 넘는 도수치료는 실손에서도 빠지니, 병원이 급여로 접수했는지가 곧 청구 가능 여부가 됩니다.</p>
+<p>그래서 의사 판단과 기록은 실손 청구에서 서류 문제로 돌아옵니다. DB손해보험은 시행 횟수를 확인할 수 있도록 진료비 세부내역서를 함께 내라고 안내했습니다. 통원 청구에는 질병분류기호가 적힌 처방전, 진료비 영수증, 진료비 세부내역서를 내고, 보험사가 관리급여 적용 여부나 선행치료 이력을 따져야 할 때는 의사 소견서나 의무기록지를 더 요청할 수 있습니다. 고시가 요구하는 선행 치료 경과와 치료효과평가가 진료기록에 남아 있으면 그 요청에 바로 답할 수 있고, 비어 있으면 병원에 다시 받아 와야 합니다.</p>
+<p>4세대 가입자가 비급여 특약으로 도수치료를 청구할 때는 확인 지점이 하나 더 있습니다. 최초 10회를 보장한 뒤에는 관절가동범위, 통증평가척도, 근력검사 같은 객관적 검사 결과로 증상 개선이나 병변 호전이 확인돼야 10회 단위로 연 50회까지 이어집니다. 관리급여로 받은 진료는 비급여가 아니라 급여로 청구되니 이 10회 조건이 그대로 붙는지는 약관을 봐야 합니다. 다만 급여 기준에도 효과 평가 기록이 의무로 들어가 있어서, 병원에 호전 기록을 요청하기는 예전보다 수월해졌습니다.</p>
+<h2>2027년 1월부터 달라지는 것</h2>
+<p><a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791229">11월 27일 건정심은 도수치료 급여기준 개정안을 의결했습니다</a>. 아래는 2027년 1월 적용을 목표로 발표된 개정안이며 실제 적용은 최종 고시를 확인해야 합니다.</p>
+<p>새로 수술을 받거나 골절을 당해 추가 치료가 필요하면 그해 연간 인정 횟수를 다시 셉니다. 15회에 예외 9회를 더한 기준이 한 번 더 적용되니, 이미 24회를 채운 사람도 예외 요건을 갖추면 한 해 48회까지 받습니다. 6세 미만 사경 환자는 연 48회로 늘어납니다. 마비 환자처럼 근골격계 통증이나 관절 구축, 강직 때문에 이동과 보행이 어려우면 도수치료와 재활기능치료를 같은 날 함께 산정할 수 있게 됩니다. 지금은 둘 중 주된 항목 하나만 인정됩니다.</p>
+<p>일반 환자의 주 2회, 연 15회 원칙은 그대로입니다. 가격도 2027년 환산지수가 바뀌어도 4만 3,850원을 유지하도록 상대가치점수를 조정했습니다.</p>
+<h2>지금 확인해 둘 것</h2>
+<p>12월에 도수치료를 받을 계획이라면 첫 방문에서 올해 남은 횟수부터 물어보세요. 병원이 도수치료관리시스템으로 바로 조회해 줍니다. 이미 15회를 채웠다면 예외 기준에 해당하는지와 남은 인정 횟수를 의료기관에 확인하세요.</p>
+<p>두 번째는 기본물리치료 기록입니다. 관리급여 도수치료를 처음 받는 사람은 2주 이상, 4회 이상 기본물리치료나 단순재활치료를 먼저 받고도 나아지지 않았다는 기록이 있어야 합니다. 다른 병원에서 받은 기록도 인정되니, 최근에 물리치료를 받은 적이 있다면 진료 기록을 챙겨 가는 편이 좋습니다. 7월 1일 이전에 받은 물리치료도 인정됩니다. 실손까지 청구할 생각이라면 도수치료 처방과 효과평가가 진료기록부에 남았는지도 같이 확인하세요. 나중에 보험사가 의무기록지를 요청할 때 바로 낼 수 있습니다.</p>
+<p>2027년 기준은 고시가 아직 개정 전입니다. 1월 이후 실제 청구에서 어떻게 적용되는지는 고시가 나온 뒤에 다시 확인할 생각입니다.</p>
+<p>확인한 자료는 보건복지부 보도자료(2026년 7월 1일, 7월 7일, 11월 27일), 건강보험심사평가원 도수치료 급여기준 질의응답(고시 제2026-136호), 금융위원회의 5세대 실손보험 Q&amp;A(2026년 5월)와 4세대 실손보험 FAQ(2021년 6월), DB손해보험과 AIA생명의 보험금 지급기준 변경 안내입니다. 실손 청구 서류 구성은 뉴스핌이 2026년 6월 30일 보험업계 설명을 인용해 전한 내용을 참고했습니다.</p>
+14:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$2f"}}]
+15:["$","$L2e",null,{"slot":"","position":"bottom"}]
+16:["$","nav",null,{"className":"post-nav","aria-label":"다른 글","children":[["$","$L5",null,{"href":"/posts/convergent-evolution-cat-phenotype/","children":[["$","span",null,{"className":"post-nav__label","children":"이전 글"}],["$","span",null,{"className":"post-nav__title","children":"고양이 같은 몸은 어떻게 여러 번 진화했나"}]]}],["$","$L5",null,{"href":"/posts/p-versus-np-explained/","className":"post-nav__next","children":[["$","span",null,{"className":"post-nav__label","children":"다음 글"}],["$","span",null,{"className":"post-nav__title","children":"P vs NP, 외판원 문제를 풀 때와 검산할 때 걸린 시간"}]]}]]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/20-v9fcr2wb2e.js","async":true}]
+18:["$","$L30",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
+1f:["$","meta","23",{"property":"article:modified_time","content":"2026-12-04T09:00:00+09:00"}]
+20:["$","meta","24",{"property":"article:author","content":"Human Record"}]
+21:["$","meta","25",{"property":"article:tag","content":"도수치료"}]
+22:["$","meta","26",{"property":"article:tag","content":"관리급여"}]
+23:["$","meta","27",{"property":"article:tag","content":"실손보험"}]
+24:["$","meta","28",{"property":"article:tag","content":"의료비"}]
+25:["$","meta","29",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","30",{"name":"twitter:title","content":"2026년 도수치료 관리급여 가격과 횟수, 실손보험 계산"}]
+27:["$","meta","31",{"name":"twitter:description","content":"2026년 7월 시행 기준 도수치료 1회 수가 43,850원과 본인부담률 95%, 기본 연 15회를 정리합니다. 실손보험 금액은 세대별 가정에 따른 계산 예시입니다."}]
+28:["$","meta","32",{"name":"twitter:image","content":"https://human-record-log.github.io/og.png"}]
+29:["$","link","33",{"rel":"icon","href":"/icon.svg?icon.1ppp26x857c6o.svg","sizes":"any","type":"image/svg+xml"}]
+2a:["$","$L32","34",{}]
+a:300
+31:null
+2d:true
+a:C
+2c:0
+f:"$undefined"
+c:"$undefined"
+9:"$undefined"
+2b:"$undefined"
+19:"$undefined"
