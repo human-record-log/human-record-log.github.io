@@ -14,6 +14,7 @@
 
 ## 글
 
+- [Qwen4의 35B만 보고 계산하면 빠지는 10GB](https://human-record-log.github.io/posts/qwen-four-model-size/): 2026년 12월 Qwen4 공식 사양에서 n-gram 임베딩 20B가 4비트 기준으로 차지하는 용량을 계산했습니다. 32GB GPU를 기준으로 GGUF 파일 크기와 비교했습니다.
 - [비트코인 급락 이후, 양자컴퓨터가 바꿀 것들](https://human-record-log.github.io/posts/quantum-computing-bitcoin-cryptography/): 2026년 12월 비트코인 급락의 시장 배경과 양자컴퓨터의 거래 서명 위험을 구분합니다. 큐비트, 간섭, 오류 정정과 암호 및 소재 연구의 변화를 설명합니다.
 - [Anthropic Knowledge Wiki는 원문 검색 비용을 어떻게 줄였나](https://human-record-log.github.io/posts/knowledge-wiki-agent-memory/): Anthropic Knowledge Wiki의 구축 비용과 질문당 비용을 비교합니다. 비용 약 1/15과 240회 손익분기점은 공개 실험의 가정이며, RAG 및 CLAUDE.md와 쓰임이 다릅니다.
 - [레타트루타이드 3상에서 위고비·마운자로와 달랐던 점](https://human-record-log.github.io/posts/triple-agonist-glp1-gip-glucagon/): 2026년 11월까지 공개된 레타트루타이드 3상 결과와 이상반응을 정리합니다. GLP-1, GIP, 글루카곤 수용체 작용이 위고비와 마운자로에서 어떻게 다른지도 비교합니다.
