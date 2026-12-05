@@ -1,0 +1,75 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/2t1-r-_tfywnv.js"
+4:"/_next/static/chunks/20-v9fcr2wb2e.js"
+5:I[22016,["$2","$3","$4"],""]
+6:I[62474,["$2","$3"],"default"]
+7:I[39756,["$2","$3"],"default"]
+8:I[37457,["$2","$3"],"default"]
+1f:"ViewportBoundary"
+20:I[97367,["$2","$3"],"$1f"]
+21:"MetadataBoundary"
+22:I[97367,["$2","$3"],"$21"]
+23:"$Sreact.suspense"
+:HL["/_next/static/chunks/3v1jkjo2q0vfd.css","style"]
+a:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"@id\":\"https://human-record-log.github.io/posts/llm-api-vs-product/\",\"headline\":\"LLM API를 실제 제품에 붙이면 달라지는 설계\",\"description\":\"AI 에이전트 데모를 운영 서비스로 옮길 때 만나는 응답 형식, 도구 호출 오류, 지연 시간과 비용 문제를 SW 아키텍트 관점에서 정리합니다.\",\"inLanguage\":\"ko-KR\",\"datePublished\":\"2026-11-27T09:00:00+09:00\",\"dateModified\":\"2026-12-04T09:00:00+09:00\",\"articleSection\":\"AI\",\"keywords\":\"AI, LLM, SW 아키텍처\",\"image\":[\"https://human-record-log.github.io/og.png\"],\"author\":{\"@type\":\"Person\",\"name\":\"Human Record\",\"url\":\"https://github.com/human-record-log\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그\",\"url\":\"https://human-record-log.github.io/\"},\"isPartOf\":{\"@type\":\"WebSite\",\"@id\":\"https://human-record-log.github.io/#website\",\"name\":\"이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그\",\"url\":\"https://human-record-log.github.io/\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://human-record-log.github.io/posts/llm-api-vs-product/\"},\"url\":\"https://human-record-log.github.io/posts/llm-api-vs-product/\"}"}}],["$","div",null,{"className":"container","children":["$","article",null,{"children":[["$","header",null,{"className":"post-header","children":[["$","$L5",null,{"href":"/","className":"back-link","children":[["$","svg",null,{"stroke":"currentColor","fill":"none","strokeWidth":"2","viewBox":"0 0 24 24","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$undefined",[["$","line","0",{"x1":"19","y1":"12","x2":"5","y2":"12","children":[]}],["$","polyline","1",{"points":"12 19 5 12 12 5","children":[]}]]],"style":{},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"글 목록"]}],["$","span",null,{"className":"post-category","children":"AI"}],["$","h1",null,{"children":"LLM API를 실제 제품에 붙이면 달라지는 설계"}],["$","div",null,{"className":"post-meta","children":[["$","span",null,{"children":[["$","svg",null,{"stroke":"currentColor","fill":"none","strokeWidth":"2","viewBox":"0 0 24 24","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$undefined",["$L11","$L12","$L13","$L14"]],"style":{},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"$L15"]}],"$L16","$L17"]}]]}],"$L18","$L19","$L1a","$L1b"]}]}]],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$a"}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"llm-api-vs-product","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
+b:[["children",{"s":"posts","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3v1jkjo2q0vfd.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t1-r-_tfywnv.js","async":true}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"theme\");if(t===\"dark\"||t===\"light\"){document.documentElement.dataset.theme=t;}}catch(e){}})();"}}],["$","script",null,{"async":true,"crossOrigin":"anonymous","src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4278170914101108"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"container site-header__inner","children":[["$","$L5",null,{"href":"/","className":"site-title","children":"이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그"}],["$","$L6",null,{}]]}]}],["$","main",null,{"className":"site-main","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","div",null,{"className":"container","children":["$","div",null,{"className":"not-found","children":[["$","h1",null,{"children":"페이지를 찾을 수 없습니다"}],["$","p",null,{"children":"주소가 바뀌었거나 삭제된 글일 수 있어요."}],["$","$L5",null,{"href":"/","children":"글 목록으로 돌아가기"}]]}]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"container site-footer__inner","children":[["$","div",null,{"className":"site-footer__about","children":["$","p",null,{"children":["© ",2026," ","Human Record"]}]}],["$","nav",null,{"className":"site-footer__links","aria-label":"바깥 링크","children":[["$","a",null,{"href":"/llms.txt","children":"llms.txt"}],["$","a",null,{"href":"https://github.com/human-record-log","target":"_blank","rel":"noreferrer noopener","children":"GitHub"}]]}]]}]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0e1013","media":"(prefers-color-scheme: dark)"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LLM API를 실제 제품에 붙이면 달라지는 설계 — 이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그"}],["$","meta","1",{"name":"description","content":"AI 에이전트 데모를 운영 서비스로 옮길 때 만나는 응답 형식, 도구 호출 오류, 지연 시간과 비용 문제를 SW 아키텍트 관점에서 정리합니다."}],["$","meta","2",{"name":"application-name","content":"이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그"}],["$","link","3",{"rel":"author","href":"https://github.com/human-record-log"}],["$","meta","4",{"name":"author","content":"Human Record"}],["$","meta","5",{"name":"keywords","content":"AI,AI,LLM,SW 아키텍처"}],["$","meta","6",{"name":"creator","content":"Human Record"}],["$","meta","7",{"name":"publisher","content":"Human Record"}],["$","meta","8",{"name":"robots","content":"index, follow"}],["$","meta","9",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","10",{"name":"google-adsense-account","content":"ca-pub-4278170914101108"}],["$","link","11",{"rel":"canonical","href":"https://human-record-log.github.io/posts/llm-api-vs-product/"}],["$","meta","12",{"property":"og:title","content":"LLM API를 실제 제품에 붙이면 달라지는 설계"}],["$","meta","13",{"property":"og:description","content":"AI 에이전트 데모를 운영 서비스로 옮길 때 만나는 응답 형식, 도구 호출 오류, 지연 시간과 비용 문제를 SW 아키텍트 관점에서 정리합니다."}],["$","meta","14",{"property":"og:url","content":"https://human-record-log.github.io/posts/llm-api-vs-product/"}],["$","meta","15",{"property":"og:site_name","content":"이제는 사람이 쓴 글이 더 적어져서 쓰는 블로그"}],["$","meta","16",{"property":"og:locale","content":"ko_KR"}],["$","meta","17",{"property":"og:image","content":"https://human-record-log.github.io/og.png"}],["$","meta","18",{"property":"og:image:width","content":"1200"}],["$","meta","19",{"property":"og:image:height","content":"630"}],["$","meta","20",{"property":"og:image:alt","content":"LLM API를 실제 제품에 붙이면 달라지는 설계"}],["$","meta","21",{"property":"og:type","content":"article"}],["$","meta","22",{"property":"article:published_time","content":"2026-11-27T09:00:00+09:00"}],["$","meta","23",{"property":"article:modified_time","content":"2026-12-04T09:00:00+09:00"}],"$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$a"}},"a":"$@2f","u":"$@30","b":"hqakzQO9s55Pckwfwghch"}
+31:I[6368,["$2","$3","$4"],"default"]
+33:I[97367,["$2","$3"],"OutletBoundary"]
+35:I[27201,["$2","$3"],"IconMark"]
+11:["$","rect","0",{"x":"3","y":"4","width":"18","height":"18","rx":"2","ry":"2","children":[]}]
+12:["$","line","1",{"x1":"16","y1":"2","x2":"16","y2":"6","children":[]}]
+13:["$","line","2",{"x1":"8","y1":"2","x2":"8","y2":"6","children":[]}]
+14:["$","line","3",{"x1":"3","y1":"10","x2":"21","y2":"10","children":[]}]
+15:["$","time",null,{"dateTime":"2026-11-27","children":"2026년 11월 27일"}]
+16:["$","span",null,{"children":["수정 ",["$","time",null,{"dateTime":"2026-12-04","children":"2026년 12월 4일"}]]}]
+17:["$","span",null,{"children":[["$","svg",null,{"stroke":"currentColor","fill":"none","strokeWidth":"2","viewBox":"0 0 24 24","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$undefined",[["$","circle","0",{"cx":"12","cy":"12","r":"10","children":[]}],["$","polyline","1",{"points":"12 6 12 12 16 14","children":[]}]]],"style":{},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],2,"분"]}]
+18:["$","$L31",null,{"slot":"","position":"top"}]
+32:Tac9,<p>요즘 주변에서 &quot;우리 서비스에도 AI 에이전트 하나 붙이자&quot;는 얘기가 진짜 쉽게 나온다. 데모만 보면 프롬프트 몇 줄에 툴 몇 개 연결하면 금방 끝날 것 같으니까. 나도 처음엔 모델 성능이 이만큼 올라왔으니 아키텍처 설계가 예전보다 단순해지겠거니 싶었다.</p>
+<p>막상 현업에서 아키텍처를 잡아보면 정반대다. 오히려 전통적인 백엔드 설계할 때보다 신경 쓸 게 더 늘어났다.</p>
+<h2>도구 호출과 실패 복구</h2>
+<p>가장 먼저 부딪히는 건 &#39;비결정성&#39;이다. 일반 API는 같은 입력을 넣으면 같은 응답이 오고, 에러가 나면 예외 코드로 떨어진다. 근데 LLM이 낀 흐름은 멀쩡히 돌다가도 가끔 엉뚱한 JSON을 뱉거나, 툴 호출 순서를 자기 마음대로 바꾼다. 결국 모델 앞단보다 <strong>뒷단 가드레일과 상태 복구 로직</strong>에 코드가 훨씬 많이 들어간다.</p>
+<h2>응답 지연과 호출 비용</h2>
+<p>두 번째는 지연 시간(Latency)과 비용 구조다. 데모에선 응답 5초 걸려도 &quot;오 신기하다&quot; 하고 넘어가지만, 실제 서비스에서는 몇 초의 지연도 이탈로 이어질 수 있다. 허용 시간은 제품의 작업과 사용자 기대에 따라 다르다. 그래서 요즘 아키텍트 입장에서 제일 많이 고민하는 건 &quot;무슨 모델을 쓸까&quot;보다 이렇다.</p>
+<ul>
+<li>굳이 비싼 추론 모델까지 안 가도 되는 단순 분기는 어디서 자를지</li>
+<li>컨텍스트를 매번 다 밀어 넣지 않고 어떻게 캐싱하고 요약해서 넘길지</li>
+<li>에이전트가 중간에 뻗었을 때 사용자한테 어디까지 롤백해서 보여줄지</li>
+</ul>
+<p>결국 AI 시대라고 해서 소프트웨어 공학의 기본이 사라지는 게 아니더라. 오히려 &quot;확률적으로 움직이는 컴포넌트 하나를, 어떻게 결정론적인 시스템 안에 안전하게 가둬서 굴릴 것인가&quot;라는 꽤 고전적인 시스템 설계 문제로 돌아온 느낌이다.</p>
+<p>요즘은 프롬프트 잘 깎는 것도 중요하지만, 모델이 헛발질해도 시스템 전체가 안 무너지게 경계를 그어 주는 설계가 훨씬 값어치가 커지고 있다. 나도 당분간은 새 모델 따라가는 것만큼이나 이 &#39;경계 긋기&#39; 패턴들을 하나씩 정리해 보려고 한다.</p>
+<h2>같이 읽기</h2>
+<ul>
+<li><a href="/posts/knowledge-wiki-agent-memory/">Knowledge Wiki로 에이전트의 원문 검색 비용 줄이기</a></li>
+<li><a href="/posts/llm-prefill-decode-qkv-attention/">입력이 길어질 때 Prefill과 Decode에서 늘어나는 비용</a></li>
+</ul>
+19:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$32"}}]
+1a:["$","$L31",null,{"slot":"","position":"bottom"}]
+1b:["$","nav",null,{"className":"post-nav","aria-label":"다른 글","children":[null,["$","$L5",null,{"href":"/posts/seoul-japan-mounjaro-daytrip/","className":"post-nav__next","children":[["$","span",null,{"className":"post-nav__label","children":"다음 글"}],["$","span",null,{"className":"post-nav__title","children":"일본 마운자로 당일치기 비용, 오사카와 후쿠오카 비교"}]]}]]}]
+1c:["$","script","script-0",{"src":"/_next/static/chunks/20-v9fcr2wb2e.js","async":true}]
+1d:["$","$L33",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]
+24:["$","meta","24",{"property":"article:author","content":"Human Record"}]
+25:["$","meta","25",{"property":"article:tag","content":"AI"}]
+26:["$","meta","26",{"property":"article:tag","content":"LLM"}]
+27:["$","meta","27",{"property":"article:tag","content":"SW 아키텍처"}]
+28:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","29",{"name":"twitter:title","content":"LLM API를 실제 제품에 붙이면 달라지는 설계"}]
+2a:["$","meta","30",{"name":"twitter:description","content":"AI 에이전트 데모를 운영 서비스로 옮길 때 만나는 응답 형식, 도구 호출 오류, 지연 시간과 비용 문제를 SW 아키텍트 관점에서 정리합니다."}]
+2b:["$","meta","31",{"name":"twitter:image","content":"https://human-record-log.github.io/og.png"}]
+2c:["$","link","32",{"rel":"icon","href":"/icon.svg?icon.1ppp26x857c6o.svg","sizes":"any","type":"image/svg+xml"}]
+2d:["$","$L35","33",{}]
+a:300
+34:null
+30:true
+a:C
+2f:0
+f:"$undefined"
+c:"$undefined"
+9:"$undefined"
+2e:"$undefined"
+1e:"$undefined"
